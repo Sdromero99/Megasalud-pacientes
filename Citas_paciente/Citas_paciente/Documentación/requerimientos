@@ -1,0 +1,35 @@
+Requisito Funcional: "lo que el cliente desee del programa"
+
+requerimeintos: "Debe especificar una fincionalidad en detalle defieniedo entradas y /o salidas"
+
+1. Un paciente debe auntenticarse con numero de cedula y clave para poder acceder a los servivco sde citas medicas, si no esta autenticado le debe permitir crear una cuenta y los datos minimos  son
+- nombre
+- apellido
+- numero de identidficación
+- barrio, telefono
+- fecha de nacimiento
+- ingresar la contraseña
+
+2. En el proyecto deben manejarse minimo 5 especialidades para solicitar las citas con los medicos expertos.
+
+3. Un paciente puee solicitrar una cita de un  tiempo de 40 minutos de cualquiera de las especialidades, de 8:00 am y la ultima a las 7:20 pm.
+
+4. El paciente puede solicitar cita con cualquier especialista, y cuantas cualquier cantidad de citas en el misma dia,mas no en la misma hora
+
+5. Cualquier paciente tiene la posibilidad de borrar una cita escribiendo la razon por la que no va a asistir
+
+6. Cualquier paciente tiene la posibilidad de reasignar una cita en caso de que no pueda asistir.
+
+7. Despues de programar una cita, se debe enviar un carreo co la informacion de la cita al mail personal
+
+8. La solicitud de cita, tambien se podra realizar por nombre de medico
+
+La informacion deberá permitirse
+
+El estudiante podra agregar funcionalidades a su conveniencia del programa.
+
+REGLA: El paciente no puede tener 2 citas del mismo especialista en el mismo dia
+
+ENTREGA 1(jueves 18 sep) : Diagrama de clase, documentación
+
+ENTREGA 2(jueves 18 sep) : Hacer un boceto de como quedaria su programa terminado
